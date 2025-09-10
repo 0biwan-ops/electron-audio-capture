@@ -1,0 +1,21 @@
+{
+  "name": "electron-audio-capture",
+  "version": "1.0.2",
+  "description": "Swift-based desktop audio capture module for Electron apps",
+  "main": "index.js",
+  "scripts": {
+    "build": "node-gyp build",
+    "rebuild": "node-gyp rebuild",
+    "install": "node-gyp rebuild"
+  },
+  "keywords": ["electron", "audio", "capture", "swift", "macos"],
+  "author": "Kunal Dubey",
+  "license": "MIT",
+  "dependencies": {
+    "node-addon-api": "^8.0.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^10.0.0"
+  },
+  "gypfile": true
+}
